@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /assistant-test/
+
+User-agent: DisclarionAssistantBot
+Allow: /
 
 Sitemap: https://connect-test.disclarion.com/sitemap.xml
